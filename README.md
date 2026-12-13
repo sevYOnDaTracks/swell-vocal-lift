@@ -1,4 +1,4 @@
-# Swell Vocal - Lift — 0.1.0 prototype
+# Swell Vocal - Lift — 0.2.0 prototype
 
 ![Swell Vocal - Lift à 40 % — Standalone Windows](docs/swell-vocal-lift-windows.png)
 
