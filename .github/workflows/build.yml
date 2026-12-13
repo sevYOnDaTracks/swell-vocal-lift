@@ -25,13 +25,12 @@ jobs:
           cd build/SwellVocalLift_artefacts/Release
           ditto -c -k --keepParent VST3 ../../../package/Swell-Vocal-Lift-macOS-VST3.zip
           ditto -c -k --keepParent AU ../../../package/Swell-Vocal-Lift-macOS-AU.zip
-          ditto -c -k --keepParent Standalone ../../../package/Swell-Vocal-Lift-macOS-Standalone.zip
       - name: Package Windows binaries
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Path package -Force
-          Compress-Archive -Path 'build/SwellVocalLift_artefacts/Release/VST3/*.vst3', 'build/SwellVocalLift_artefacts/Release/Standalone/*.exe' -DestinationPath 'package/Swell-Vocal-Lift-Windows.zip'
+          Compress-Archive -Path 'build/SwellVocalLift_artefacts/Release/VST3/*.vst3' -DestinationPath 'package/Swell-Vocal-Lift-Windows.zip'
       - uses: actions/upload-artifact@v4
         with:
           name: Swell-Vocal-Lift-${{ runner.os }}
